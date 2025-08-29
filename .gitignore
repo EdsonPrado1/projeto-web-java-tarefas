@@ -1,0 +1,15 @@
+# Arquivos gerados pelo Maven
+/target/
+
+# Arquivos de log
+*.log
+
+# Arquivos do Eclipse
+.classpath
+.project
+.settings/
+.DS_Store
+
+# Arquivos do IntelliJ IDEA (bônus)
+.idea/
+*.iml
